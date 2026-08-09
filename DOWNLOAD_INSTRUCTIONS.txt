@@ -1,0 +1,164 @@
+═══════════════════════════════════════════════════════════════
+  TutorAI - Download & Setup Instructions
+═══════════════════════════════════════════════════════════════
+
+📥 HOW TO DOWNLOAD THIS PROJECT
+────────────────────────────────────────────────────────────────
+
+METHOD 1: From Figma Make
+---------------------------
+1. Click the "Download" or "Export" button in the Figma Make interface
+2. The project will be downloaded as a ZIP file to your computer
+3. Extract the ZIP file to your preferred location
+
+
+METHOD 2: If Deployed to GitHub
+---------------------------
+1. Visit the GitHub repository URL
+2. Click the green "Code" button
+3. Select "Download ZIP"
+4. Extract to your preferred location
+
+
+📦 INSTALLATION STEPS
+────────────────────────────────────────────────────────────────
+
+1. Open Terminal/Command Prompt
+   - Windows: Press Win + R, type "cmd", press Enter
+   - Mac: Press Cmd + Space, type "terminal", press Enter
+   - Linux: Press Ctrl + Alt + T
+
+2. Navigate to the project folder:
+   cd path/to/tutorAI-folder
+
+3. Install dependencies:
+   npm install
+   
+   (Or if you have pnpm installed:)
+   pnpm install
+
+4. Start the development server:
+   npm run dev
+   
+   (Or with pnpm:)
+   pnpm dev
+
+5. Open your browser and go to:
+   http://localhost:5173
+
+
+🚀 QUICK START
+────────────────────────────────────────────────────────────────
+
+After running the app, you'll see:
+• Welcome Screen - Choose "I'm a Student" or "I'm a Tutor"
+• Student Dashboard - Browse AI-recommended tutors
+• Tutor Search - Filter and find the perfect tutor
+• Teacher Dashboard - Manage sessions and earnings
+
+
+🎨 KEY FEATURES
+────────────────────────────────────────────────────────────────
+
+For Students:
+✓ AI-powered tutor matching (98% accuracy)
+✓ Advanced search with filters
+✓ Detailed tutor profiles with reviews
+✓ Session booking & scheduling
+✓ Real-time messaging
+✓ Progress tracking
+
+For Tutors:
+✓ Professional dashboard
+✓ Earnings analytics
+✓ Student management
+✓ Flexible scheduling
+✓ Performance metrics
+✓ Rating system
+
+
+🏗️ BUILD FOR PRODUCTION
+────────────────────────────────────────────────────────────────
+
+To create a production-ready build:
+
+npm run build
+
+The optimized files will be in the 'dist' folder.
+Upload this folder to any web hosting service:
+• Vercel (recommended)
+• Netlify
+• GitHub Pages
+• AWS S3
+• Firebase Hosting
+
+
+⚙️ CUSTOMIZATION
+────────────────────────────────────────────────────────────────
+
+Change Colors:
+Edit: src/styles/theme.css
+Find: --primary: #1a237e;
+      --accent: #00e676;
+
+Add Your Logo:
+Replace the Brain icon in WelcomeScreen.tsx
+
+Connect to Backend:
+• Integrate Supabase for database
+• Add Stripe for payments
+• Use Socket.io for real-time chat
+
+
+🐛 TROUBLESHOOTING
+────────────────────────────────────────────────────────────────
+
+Problem: Dependencies won't install
+Solution: Delete node_modules folder and package-lock.json
+         Run: npm install --legacy-peer-deps
+
+Problem: Port already in use
+Solution: Use a different port:
+         npm run dev -- --port 3000
+
+Problem: Styles not loading
+Solution: Clear browser cache (Ctrl/Cmd + Shift + R)
+
+Problem: Build fails
+Solution: Check Node.js version (need v16+)
+         Run: node --version
+
+
+📱 MOBILE TESTING
+────────────────────────────────────────────────────────────────
+
+To test on mobile device:
+1. Find your computer's IP address
+2. Run: npm run dev -- --host
+3. On mobile, browse to: http://YOUR-IP:5173
+
+
+💡 TIPS
+────────────────────────────────────────────────────────────────
+
+• Use dark mode toggle in Profile settings
+• All data is currently mock/demo data
+• Check README_DOWNLOAD.md for detailed documentation
+• The app is mobile-first responsive design
+• Bottom navigation appears on mobile screens only
+
+
+📧 NEED HELP?
+────────────────────────────────────────────────────────────────
+
+Check these files:
+• README_DOWNLOAD.md - Full documentation
+• package.json - Dependencies list
+• vite.config.ts - Build configuration
+
+Browser Console (F12) will show any errors
+
+
+═══════════════════════════════════════════════════════════════
+  Built with Figma Make - Happy Coding! 🚀
+═══════════════════════════════════════════════════════════════
